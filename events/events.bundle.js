@@ -80,79 +80,82 @@ module.exports = [
   },
 
 
-  // {
-  //   slug: 'tuesday-social-play-13-october-morning',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-10-13',
-  //   start: '09:30',
-  //   end: '11:30',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: 'https://buy.stripe.com/3cI6oG2VQcvvc81gEt0Ba0l'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
+  {
+    slug: 'little-winter-florists-and-gingerbread-party-11-december',
+    title: 'Little Winter Florists 🌿 & Gingerbread Party 🍪',
+    date: '2026-12-11',
+    start: '14:00',
+    end: '16:00',
+    prices: [
+      {
+        label: 'Members',
+        price: '£15',
+        bookingUrl: 'https://buy.stripe.com/5kQ7sKcwqeDD4Fz87X0Ba0I'
+      },
+      {
+        label: 'Non-members',
+        price: '£19',
+        bookingUrl: 'https://buy.stripe.com/bJecN4682brreg9fAp0Ba0J'
+      }
+    ],
+    images: [
+      './assets/winter-florist.png',
+      './assets/gingerbread-man.png',
+      './assets/winter-decoration.png',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+    `
+      A little festive creativity for little hands!
 
-  // {
-  //   slug: 'tuesday-social-play-13-october-afternoon',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-10-13',
-  //   start: '13:00',
-  //   end: '15:00',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: 'https://buy.stripe.com/5kQeVcfIC6772xrgEt0Ba0m'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
+      Join us at Swap & Play for a cosy winter morning of making, decorating and snacking.
+
+      A relaxed, hands-on festive workshop for little ones and their grown-ups.
+
+      No experience needed – just come along and enjoy some seasonal fun! 
+    `,
+    details: [
+      '🌿 Create your own little winter greenery arrangement to take home.',
+
+      '🍪 Decorate delicious gingerbread biscuits.',
+
+      '☕ Enjoy some festive treats, tea and coffee while the little ones have fun.',
+      'One ticket covers one adult and all their children – bring the whole family!'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#',
+  },
+
+  {
+    slug: 'community-potluck-20-december-afternoon',
+    title: '🌿 Community Potluck at Swap & Play',
+    date: '2026-12-20',
+    start: '11:00',
+    end: '16:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSe-zXuXC9Wns--7E64h0QbWgXK67MEPTtH9bl70xDVyEYjY-w/viewform?usp=publish-editor'
+      }
+    ],
+    images: [
+      './assets/potluck.png',
+      './assets/potluck-table.png',
+    ],
+    description:
+      `Good food, little ones playing and lovely local company! Join us for a relaxed community get-together at Swap & Play. Bring a little something to share, homemade or shop-bought, sweet or savoury, and let's enjoy a meal together.`,
+    details: [
+    `A few little guidelines to make it enjoyable for everyone:`,
+    `🥕 Vegetarian food, please.`,
+    `🍎 Healthy-ish and toddler-friendly options are encouraged.`,
+    `🥣 Homemade or shop-bought – both are welcome!`,
+    `💚 Bring enough to share, and don't worry about making anything fancy.`
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
 
   {
     slug: 'wednesday-open-play-14-october',
