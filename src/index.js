@@ -129,7 +129,7 @@ function page (cb) {
 
         <!-- HOW TO VISIT -->
         <section class="section how-to-visit-section"
-                 id="how-to-visit">
+                 id="how-to-visit" name="how-to-visit">
           <div class="content content-wide">
 
             <div class="section-heading center">

@@ -127,7 +127,7 @@ module.exports = [
     prices: [
       {
         label: 'Limited availability',
-        price: 'FREE',
+        price: 'FREE for members/pass holders',
         bookingUrl:
           'https://docs.google.com/forms/d/e/1FAIpQLSe-zXuXC9Wns--7E64h0QbWgXK67MEPTtH9bl70xDVyEYjY-w/viewform?usp=publish-editor'
       }
