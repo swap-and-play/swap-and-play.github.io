@@ -728,22 +728,51 @@ function page (cb) {
   `
   
   /* INTERACTIONS */
+
+  function scrollToHashTarget() {
+    const hash = window.location.hash;
+    if (!hash || hash === '#') return;
+
+    const targetId = decodeURIComponent(hash.substring(1));
+    const target = shadow.getElementById(targetId);
+
+    if (!target) return;
+
+    target.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    });
+  }
+
+  // Handle internal navigation clicks
   shadow.querySelectorAll('a[href^="#"]').forEach(link => {
     link.addEventListener('click', event => {
-      const targetId = link.getAttribute('href')
-      if (!targetId || targetId === '#') return
+      const targetId = link.getAttribute('href');
+      if (!targetId || targetId === '#') return;
 
-      const target = shadow.querySelector(targetId)
-      if (!target) return
+      const target = shadow.querySelector(targetId);
+      if (!target) return;
 
-      event.preventDefault()
+      event.preventDefault();
+
+      window.history.pushState(null, '', targetId);
 
       target.scrollIntoView({
         behavior: 'smooth',
         block: 'start'
-      })
-    })
-  })
+      });
+    });
+  });
+
+  // Handle direct links and QR-code visits
+  window.addEventListener('hashchange', scrollToHashTarget);
+
+  // Handle the initial page load
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      scrollToHashTarget();
+    });
+  });
 
   // CAROUSEL
 
