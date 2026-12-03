@@ -1490,17 +1490,17 @@ module.exports = function get_theme () {
     }
 
     .mini-pass strong {
-      font-size: 13px;
+      font-size: 18px;
     }
 
     .mini-pass span {
       color: var(--blue);
-      font-size: 25px;
+      font-size: 40px;
       font-weight: 800;
       line-height: 1.1;
     }
 
-        .mini-pass:hover {
+    .mini-pass:hover {
       transform: translateY(-2px);
       box-shadow: 0 7px 16px rgba(48, 79, 79, 0.12);
     }
