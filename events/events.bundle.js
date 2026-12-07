@@ -149,7 +149,6 @@ module.exports = [
       `Good food, little ones playing and lovely local company! Join us for a relaxed community get-together at Swap & Play. Bring a little something to share, homemade or shop-bought, sweet or savoury, and let's enjoy a meal together.`,
     details: [
     `A few little guidelines to make it enjoyable for everyone:`,
-    `🥕 Vegetarian food, please.`,
     `🍎 Healthy-ish and toddler-friendly options are encouraged.`,
     `🥣 Homemade or shop-bought – both are welcome!`,
     `💚 Bring enough to share, and don't worry about making anything fancy.`
