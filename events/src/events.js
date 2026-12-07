@@ -71,50 +71,51 @@ module.exports = [
     bookingUrl: '#'
   },
 
-
   {
-    slug: 'little-winter-florists-and-gingerbread-party-11-december',
-    title: 'Little Winter Florists 🌿 & Gingerbread Party 🍪',
+    slug: 'little-gingerbread-decorating-party-11-december',
+    title: 'Little Gingerbread Decorating Party 🍪',
     date: '2026-12-11',
-    start: '14:00',
-    end: '16:00',
+    start: '10:00',
+    end: '12:00',
     prices: [
       {
-        label: 'Members',
-        price: '£15',
-        bookingUrl: 'https://buy.stripe.com/5kQ7sKcwqeDD4Fz87X0Ba0I'
+        label: 'Members & Pass Holders',
+        price: '£5',
+        bookingUrl: 'https://buy.stripe.com/5kQaEWcwqcvvgoh73T0Ba0K'
       },
       {
-        label: 'Non-members',
-        price: '£19',
-        bookingUrl: 'https://buy.stripe.com/bJecN4682brreg9fAp0Ba0J'
+        label: 'Non-pass holders',
+        price: '£10',
+        bookingUrl: 'https://buy.stripe.com/bJebJ02VQ8ffeg9fAp0Ba0L'
       }
     ],
     images: [
-      './assets/winter-florist.png',
       './assets/gingerbread-man.png',
       './assets/winter-decoration.png',
       './assets/swapandplay4.jpg'
     ],
-    description:
-    `
-      A little festive creativity for little hands!
+    description: `
+      A little festive fun for little hands!
 
-      Join us at Swap & Play for a cosy winter morning of making, decorating and snacking.
+      Join us at Swap & Play for a cosy morning
+      of gingerbread decorating, sweet treats and play.
 
-      A relaxed, hands-on festive workshop for little ones and their grown-ups.
+      We'll have delicious gingerbread biscuits ready
+      for little ones to decorate with icing and colourful
+      sprinkles. Then it's time to enjoy their creations
+      and have some festive fun together!
 
-      No experience needed – just come along and enjoy some seasonal fun! 
+      No experience needed – just come along and enjoy
+      some seasonal fun!
     `,
     details: [
-      '🌿 Create your own little winter greenery arrangement to take home.',
-
-      '🍪 Decorate delicious gingerbread biscuits.',
-
-      '☕ Enjoy some festive treats, tea and coffee while the little ones have fun.',
-      'One ticket covers one adult and all their children – bring the whole family!'
+      '🍪 Decorate your own gingerbread biscuits.',
+      '✨ Plenty of icing and colourful sprinkles.',
+      '☕ Enjoy festive treats, tea and coffee.',
+      '🎈 Relaxed morning of play and festive fun.',
+      'One ticket covers one adult and all their children.'
     ],
-    buttonLabel: 'Register',
+    buttonLabel: 'Book Your Place',
     bookingUrl: '#',
   },
 
