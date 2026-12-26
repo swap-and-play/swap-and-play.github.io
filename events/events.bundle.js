@@ -1448,9 +1448,14 @@ module.exports = [
     end: '14:00',
     prices: [
       {
-        label: 'Five-week Baby Club programme',
+        label: 'Five-week Baby Club programme (Non-members)',
         price: '£98 per family',
-        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+        bookingUrl: 'https://buy.stripe.com/00w8wOdAufHH5JD3RH0Ba0P'
+      },
+      {
+        label: 'Five-week Baby Club programme (Members)',
+        price: '£50 per family',
+        bookingUrl: 'https://buy.stripe.com/fZu4gyfICcvvc810Fv0Ba0O'
       }
     ],
     images: [
@@ -1482,9 +1487,14 @@ module.exports = [
     end: '14:00',
     prices: [
       {
-        label: 'Five-week Baby Club programme',
+        label: 'Five-week Baby Club programme (Non-members)',
         price: '£98 per family',
-        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+        bookingUrl: 'https://buy.stripe.com/00w8wOdAufHH5JD3RH0Ba0P'
+      },
+      {
+        label: 'Five-week Baby Club programme (Members)',
+        price: '£50 per family',
+        bookingUrl: 'https://buy.stripe.com/fZu4gyfICcvvc810Fv0Ba0O'
       }
     ],
     images: [
@@ -1516,9 +1526,14 @@ module.exports = [
     end: '14:00',
     prices: [
       {
-        label: 'Five-week Baby Club programme',
+        label: 'Five-week Baby Club programme (Non-members)',
         price: '£98 per family',
-        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+        bookingUrl: 'https://buy.stripe.com/00w8wOdAufHH5JD3RH0Ba0P'
+      },
+      {
+        label: 'Five-week Baby Club programme (Members)',
+        price: '£50 per family',
+        bookingUrl: 'https://buy.stripe.com/fZu4gyfICcvvc810Fv0Ba0O'
       }
     ],
     images: [
@@ -1550,9 +1565,14 @@ module.exports = [
     end: '14:00',
     prices: [
       {
-        label: 'Five-week Baby Club programme',
+        label: 'Five-week Baby Club programme (Non-members)',
         price: '£98 per family',
-        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+        bookingUrl: 'https://buy.stripe.com/00w8wOdAufHH5JD3RH0Ba0P'
+      },
+      {
+        label: 'Five-week Baby Club programme (Members)',
+        price: '£50 per family',
+        bookingUrl: 'https://buy.stripe.com/fZu4gyfICcvvc810Fv0Ba0O'
       }
     ],
     images: [
@@ -1584,9 +1604,14 @@ module.exports = [
     end: '14:00',
     prices: [
       {
-        label: 'Five-week Baby Club programme',
+        label: 'Five-week Baby Club programme (Non-members)',
         price: '£98 per family',
-        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+        bookingUrl: 'https://buy.stripe.com/00w8wOdAufHH5JD3RH0Ba0P'
+      },
+      {
+        label: 'Five-week Baby Club programme (Members)',
+        price: '£50 per family',
+        bookingUrl: 'https://buy.stripe.com/fZu4gyfICcvvc810Fv0Ba0O'
       }
     ],
     images: [

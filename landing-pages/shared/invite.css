@@ -132,7 +132,7 @@ h1 {
   max-width: 650px;
   margin: 14px auto;
   color: var(--ink);
-  font-size: 1.5rem
+  font-size: 1.5rem;
   font-weight: 900;
   line-height: 1.04;
   letter-spacing: -0.035em;
@@ -160,9 +160,24 @@ h1 {
 }
 
 /* BUTTONS */
-
-.cta {
-  display: inline-flex;
+.booking-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin: 1.25rem 0;
+}
+.booking-options .member-cta {
+  background: #526b58;
+}
+.booking-note {
+  margin: 0.5rem 0 1rem;
+  font-size: 0.95rem;
+}
+.cta, .member-cta {
+  flex: 1 1 220px;
+  text-align: center;
+  box-sizing: border-box;  
   min-height: 54px;
   align-items: center;
   justify-content: center;
@@ -181,13 +196,13 @@ h1 {
   transition: transform 0.15s ease, background 0.15s ease;
 }
 
-.cta:hover {
+.cta:hover, .member-cta:hover {
   background: #386f99;
   color: var(--white);
   transform: translateY(-1px);
 }
 
-.cta:focus-visible {
+.cta:focus-visible, .member-cta:focus-visible {
   outline: 3px solid var(--pink);
   outline-offset: 4px;
 }
@@ -405,7 +420,7 @@ h1 {
 .cta-panel h2 {
   margin: 0 0 8px;
   color: var(--ink);
-  font-size: 1.5rem
+  font-size: 1.5rem;
   font-weight: 900;
   line-height: 1.2;
 }
@@ -505,6 +520,9 @@ h1 {
 /* TABLET AND MOBILE */
 
 @media (max-width: 640px) {
+  body {
+    background-image: none;
+  }
   .page {
     width: min(calc(100% - 28px), var(--page-width));
     padding-top: 22px;
@@ -588,6 +606,9 @@ h1 {
 }
 
 @media (max-width: 420px) {
+  body {
+    background-image: none;
+  }
   .page {
     width: min(calc(100% - 24px), var(--page-width));
   }
