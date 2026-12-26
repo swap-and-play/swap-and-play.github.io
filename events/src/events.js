@@ -931,6 +931,302 @@ module.exports = [
     buttonLabel: 'Register',
     bookingUrl: '#'
   },
+    {
+    slug: 'wednesday-open-play-30-december',
+    title: 'Wednesday Open Play 🧸',
+    date: '2026-12-30',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'wednesday-open-play-6-january',
+    title: 'Wednesday Open Play 🧸',
+    date: '2027-01-06',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'wednesday-open-play-13-january',
+    title: 'Wednesday Open Play 🧸',
+    date: '2027-01-13',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'wednesday-open-play-20-january',
+    title: 'Wednesday Open Play 🧸',
+    date: '2027-01-20',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'wednesday-open-play-27-january',
+    title: 'Wednesday Open Play 🧸',
+    date: '2027-01-27',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'wednesday-open-play-3-february',
+    title: 'Wednesday Open Play 🧸',
+    date: '2027-02-03',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'wednesday-open-play-10-february',
+    title: 'Wednesday Open Play 🧸',
+    date: '2027-02-10',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'wednesday-open-play-17-february',
+    title: 'Wednesday Open Play 🧸',
+    date: '2027-02-17',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'wednesday-open-play-24-february',
+    title: 'Wednesday Open Play 🧸',
+    date: '2027-02-24',
+    start: '10:00',
+    end: '12:00',
+    prices: [
+      {
+        label: 'Limited availability',
+        price: 'FREE',
+        bookingUrl:
+          'https://docs.google.com/forms/d/e/1FAIpQLSfuaX71bQ4iPYYRQMssdbGB-m38A7gmJbiBqiI6l55NwMIX3w/viewform?usp=header'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      './assets/swapandplay3.jpg',
+      './assets/swapandplay4.jpg'
+    ],
+    description:
+      'A relaxed, social play morning for families with children aged 0–5.',
+    details: [
+      'Free to attend',
+      'Registration required',
+      'Play and explore at your own pace',
+      'Tea & coffee included',
+      'Suitable for babies, toddlers and preschoolers'
+    ],
+    buttonLabel: 'Register',
+    bookingUrl: '#'
+  },
   {
     slug: 'moorfield-playdate-20-november',
     title: 'Moorfield Nursery Playdate 🌈',
@@ -1136,4 +1432,348 @@ module.exports = [
   //   buttonLabel: 'Book',
   //   bookingUrl: '#'
   // }
+    {
+    slug: 'baby-club-2027-01-27',
+    title: 'Baby Club with Claire 👶',
+    date: '2027-01-27',
+    start: '13:00',
+    end: '14:00',
+    prices: [
+      {
+        label: 'Five-week Baby Club programme',
+        price: '£98 per family',
+        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+      }
+    ],
+    images: [
+      '../landing-pages/assets/baby-massage-class.jpg',
+      '../landing-pages/assets/claire-portrait.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A weekly baby-care and baby massage session with Claire from Let’s Talk About Babies, as part of our five-week Baby Club programme at Swap & Play.',
+    details: [
+      'Exclusive session for enrolled Baby Club families',
+      'Weekly baby massage and baby-care sessions with Claire',
+      'Unlimited Swap & Play access for five weeks',
+      'Community Wardrobe access for five weeks',
+      'Weekly Baby Café meet-ups included',
+      'Five-week programme: £98 per family'
+    ],
+    buttonLabel: 'Book Baby Club',
+    bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+  },
+
+  {
+    slug: 'baby-club-2027-02-03',
+    title: 'Baby Club with Claire 👶',
+    date: '2027-02-03',
+    start: '13:00',
+    end: '14:00',
+    prices: [
+      {
+        label: 'Five-week Baby Club programme',
+        price: '£98 per family',
+        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+      }
+    ],
+    images: [
+      '../landing-pages/assets/baby-massage-class.jpg',
+      '../landing-pages/assets/claire-portrait.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A weekly baby-care and baby massage session with Claire from Let’s Talk About Babies, as part of our five-week Baby Club programme at Swap & Play.',
+    details: [
+      'Exclusive session for enrolled Baby Club families',
+      'Weekly baby massage and baby-care sessions with Claire',
+      'Unlimited Swap & Play access for five weeks',
+      'Community Wardrobe access for five weeks',
+      'Weekly Baby Café meet-ups included',
+      'Five-week programme: £98 per family'
+    ],
+    buttonLabel: 'Book Baby Club',
+    bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+  },
+
+  {
+    slug: 'baby-club-2027-02-10',
+    title: 'Baby Club with Claire 👶',
+    date: '2027-02-10',
+    start: '13:00',
+    end: '14:00',
+    prices: [
+      {
+        label: 'Five-week Baby Club programme',
+        price: '£98 per family',
+        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+      }
+    ],
+    images: [
+      '../landing-pages/assets/baby-massage-class.jpg',
+      '../landing-pages/assets/claire-portrait.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A weekly baby-care and baby massage session with Claire from Let’s Talk About Babies, as part of our five-week Baby Club programme at Swap & Play.',
+    details: [
+      'Exclusive session for enrolled Baby Club families',
+      'Weekly baby massage and baby-care sessions with Claire',
+      'Unlimited Swap & Play access for five weeks',
+      'Community Wardrobe access for five weeks',
+      'Weekly Baby Café meet-ups included',
+      'Five-week programme: £98 per family'
+    ],
+    buttonLabel: 'Book Baby Club',
+    bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+  },
+
+  {
+    slug: 'baby-club-2027-02-17',
+    title: 'Baby Club with Claire 👶',
+    date: '2027-02-17',
+    start: '13:00',
+    end: '14:00',
+    prices: [
+      {
+        label: 'Five-week Baby Club programme',
+        price: '£98 per family',
+        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+      }
+    ],
+    images: [
+      '../landing-pages/assets/baby-massage-class.jpg',
+      '../landing-pages/assets/claire-portrait.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A weekly baby-care and baby massage session with Claire from Let’s Talk About Babies, as part of our five-week Baby Club programme at Swap & Play.',
+    details: [
+      'Exclusive session for enrolled Baby Club families',
+      'Weekly baby massage and baby-care sessions with Claire',
+      'Unlimited Swap & Play access for five weeks',
+      'Community Wardrobe access for five weeks',
+      'Weekly Baby Café meet-ups included',
+      'Five-week programme: £98 per family'
+    ],
+    buttonLabel: 'Book Baby Club',
+    bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+  },
+
+  {
+    slug: 'baby-club-2027-02-24',
+    title: 'Baby Club with Claire 👶',
+    date: '2027-02-24',
+    start: '13:00',
+    end: '14:00',
+    prices: [
+      {
+        label: 'Five-week Baby Club programme',
+        price: '£98 per family',
+        bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+      }
+    ],
+    images: [
+      '../landing-pages/assets/baby-massage-class.jpg',
+      '../landing-pages/assets/claire-portrait.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A weekly baby-care and baby massage session with Claire from Let’s Talk About Babies, as part of our five-week Baby Club programme at Swap & Play.',
+    details: [
+      'Exclusive session for enrolled Baby Club families',
+      'Weekly baby massage and baby-care sessions with Claire',
+      'Unlimited Swap & Play access for five weeks',
+      'Community Wardrobe access for five weeks',
+      'Weekly Baby Café meet-ups included',
+      'Five-week programme: £98 per family'
+    ],
+    buttonLabel: 'Book Baby Club',
+    bookingUrl: 'https://swapandplaywharfedale.co.uk/baby-club'
+  },
+
+  {
+    slug: 'baby-cafe-2027-01-29',
+    title: 'Baby Café ☕',
+    date: '2027-01-29',
+    start: '11:00',
+    end: '13:00',
+    prices: [
+      {
+        label: 'Baby Club families',
+        price: 'Included'
+      },
+      {
+        label: 'Other visitors',
+        price: 'Standard day pass required'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A relaxed get-together for parents and babies at Swap & Play. Meet other local parents, chat over a cuppa and share something sweet. Tea and coffee included.',
+    details: [
+      'Open to local parents and babies',
+      'Baby Club families attend as part of their programme',
+      'Other visitors can join with a standard Swap & Play day pass',
+      'A relaxed space to meet, chat and connect',
+      'Tea and coffee included'
+    ],
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'baby-cafe-2027-02-05',
+    title: 'Baby Café ☕',
+    date: '2027-02-05',
+    start: '11:00',
+    end: '13:00',
+    prices: [
+      {
+        label: 'Baby Club families',
+        price: 'Included'
+      },
+      {
+        label: 'Other visitors',
+        price: 'Standard day pass required'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A relaxed get-together for parents and babies at Swap & Play. Meet other local parents, chat over a cuppa and share something sweet. Tea and coffee included.',
+    details: [
+      'Open to local parents and babies',
+      'Baby Club families attend as part of their programme',
+      'Other visitors can join with a standard Swap & Play day pass',
+      'A relaxed space to meet, chat and connect',
+      'Tea and coffee included'
+    ],
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'baby-cafe-2027-02-12',
+    title: 'Baby Café ☕',
+    date: '2027-02-12',
+    start: '11:00',
+    end: '13:00',
+    prices: [
+      {
+        label: 'Baby Club families',
+        price: 'Included'
+      },
+      {
+        label: 'Other visitors',
+        price: 'Standard day pass required'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A relaxed get-together for parents and babies at Swap & Play. Meet other local parents, chat over a cuppa and share something sweet. Tea and coffee included.',
+    details: [
+      'Open to local parents and babies',
+      'Baby Club families attend as part of their programme',
+      'Other visitors can join with a standard Swap & Play day pass',
+      'A relaxed space to meet, chat and connect',
+      'Tea and coffee included'
+    ],
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'baby-cafe-2027-02-19',
+    title: 'Baby Café ☕',
+    date: '2027-02-19',
+    start: '11:00',
+    end: '13:00',
+    prices: [
+      {
+        label: 'Baby Club families',
+        price: 'Included'
+      },
+      {
+        label: 'Other visitors',
+        price: 'Standard day pass required'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A relaxed get-together for parents and babies at Swap & Play. Meet other local parents, chat over a cuppa and share something sweet. Tea and coffee included.',
+    details: [
+      'Open to local parents and babies',
+      'Baby Club families attend as part of their programme',
+      'Other visitors can join with a standard Swap & Play day pass',
+      'A relaxed space to meet, chat and connect',
+      'Tea and coffee included'
+    ],
+    bookingUrl: '#'
+  },
+
+  {
+    slug: 'baby-cafe-2027-02-26',
+    title: 'Baby Café ☕',
+    date: '2027-02-26',
+    start: '11:00',
+    end: '13:00',
+    prices: [
+      {
+        label: 'Baby Club families',
+        price: 'Included'
+      },
+      {
+        label: 'Other visitors',
+        price: 'Standard day pass required'
+      }
+    ],
+    images: [
+      './assets/swapandplay1.jpg',
+      './assets/swapandplay2.jpg',
+      '../landing-pages/assets/room.jpg',
+      '../landing-pages/assets/baby-area.jpg',
+      '../landing-pages/assets/baby-area-detail.jpg',
+    ],
+    description:
+      'A relaxed get-together for parents and babies at Swap & Play. Meet other local parents, chat over a cuppa and share something sweet. Tea and coffee included.',
+    details: [
+      'Open to local parents and babies',
+      'Baby Club families attend as part of their programme',
+      'Other visitors can join with a standard Swap & Play day pass',
+      'A relaxed space to meet, chat and connect',
+      'Tea and coffee included'
+    ],
+    bookingUrl: '#'
+  }
 ];
