@@ -211,45 +211,6 @@ module.exports = [
     ],
     bookingUrl: '#'
   },
-
-  // {
-  //   slug: 'move_and_nourish-20-october',
-  //   title: 'Move & Nourish 🍃',
-  //   date: '2026-10-20',
-  //   start: '13:00',
-  //   end: '15:00',
-  //   prices: [
-  //     {
-  //       label: 'Members and Pass Holders',
-  //       price: '£8',
-  //       bookingUrl: 'https://buy.stripe.com/28E5kCdAubrr4Fzdsh0Ba0v'
-  //     },
-  //     {
-  //       label: 'Non-members',
-  //       price: '£13',
-  //       bookingUrl: 'https://buy.stripe.com/eVqcN4fIC3YZgohag50Ba0w'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/move&nourish.jpg',
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A feel-good wellbeing session for mums, with gentle movement, nourishing food ideas and stay & play.',
-  //   details: [
-  //     'Take a little time for yourself while spending time with your little one. Join us for a relaxed, friendly wellbeing session designed especially for mums and their children.',
-  //     '🍃 Move: Enjoy feel-good movement to help you reconnect with your body and boost your energy. No fitness experience needed!',
-  //     '🥑 Nourish: Discover simple, nutritious snack ideas and practical healthy-living tips that fit into busy family life, with easy food demonstrations.',
-  //     '☕ Stay & Play: After the first hour, stay for another hour of relaxed play and conversation while your little ones explore and you connect with other local mums.',
-  //     '🍎 Nutritious snacks, tea and coffee included.',
-  //     '👶 Children are welcome throughout the session, so there is no need to arrange childcare.',
-  //     '💛 A friendly, informal space to recharge, pick up practical ideas and meet other mums.',
-  //     '🎟️ Limited to just 5 spots, so everyone can enjoy a more personal experience.'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
   {
     slug: 'wednesday-open-play-21-october',
     title: 'Wednesday Open Play 🧸',
@@ -320,81 +281,6 @@ module.exports = [
     ],
     bookingUrl: '#'
   },
-
-  // {
-  //   slug: 'tuesday-social-play-27-october-morning',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-10-27',
-  //   start: '09:30',
-  //   end: '11:30',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: 'https://buy.stripe.com/00w8wOfIC3YZ8VP5ZP0Ba0p'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
-  // {
-  //   slug: 'tuesday-social-play-27-october-afternoon',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-10-27',
-  //   start: '13:00',
-  //   end: '15:00',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: 'https://buy.stripe.com/5kQ3cuaoibrr9ZTgEt0Ba0q'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
   {
     slug: 'wednesday-open-play-28-october',
     title: 'Wednesday Open Play 🧸',
@@ -463,81 +349,6 @@ module.exports = [
     buttonLabel: 'Register',
     bookingUrl: '#'
   },
-
-  // {
-  //   slug: 'tuesday-social-play-3-november-morning',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-11-03',
-  //   start: '09:30',
-  //   end: '11:30',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: '#'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
-  // {
-  //   slug: 'tuesday-social-play-3-november-afternoon',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-11-03',
-  //   start: '13:00',
-  //   end: '15:00',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: '#'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
   {
     slug: 'wednesday-open-play-4-november',
     title: 'Wednesday Open Play 🧸',
@@ -570,81 +381,6 @@ module.exports = [
     buttonLabel: 'Register',
     bookingUrl: '#'
   },
-
-  // {
-  //   slug: 'tuesday-social-play-10-november-morning',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-11-10',
-  //   start: '09:30',
-  //   end: '11:30',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: '#'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
-  // {
-  //   slug: 'tuesday-social-play-10-november-afternoon',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-11-10',
-  //   start: '13:00',
-  //   end: '15:00',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: '#'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
   {
     slug: 'wednesday-open-play-11-november',
     title: 'Wednesday Open Play 🧸',
@@ -717,81 +453,6 @@ module.exports = [
     buttonLabel: 'Register',
     bookingUrl: '#'
   },
-
-  // {
-  //   slug: 'tuesday-social-play-17-november-morning',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-11-17',
-  //   start: '09:30',
-  //   end: '11:30',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: '#'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
-  // {
-  //   slug: 'tuesday-social-play-17-november-afternoon',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-11-17',
-  //   start: '13:00',
-  //   end: '15:00',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: '#'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
   {
     slug: 'wednesday-open-play-18-november',
     title: 'Wednesday Open Play 🧸',
@@ -824,81 +485,6 @@ module.exports = [
     buttonLabel: 'Register',
     bookingUrl: '#'
   },
-
-  // {
-  //   slug: 'tuesday-social-play-24-november-morning',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-11-24',
-  //   start: '09:30',
-  //   end: '11:30',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: '#'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
-  // {
-  //   slug: 'tuesday-social-play-24-november-afternoon',
-  //   title: 'Tuesday Social Play',
-  //   date: '2026-11-24',
-  //   start: '13:00',
-  //   end: '15:00',
-  //   prices: [
-  //     {
-  //       label: 'Drop-in',
-  //       price: '£6',
-  //       bookingUrl: '#'
-  //     },
-  //     {
-  //       label: '5-visit pass',
-  //       price: '£25',
-  //       bookingUrl: 'https://buy.stripe.com/fZu6oGcwqeDDb3X0Fv0Ba0r'
-  //     }
-  //   ],
-  //   images: [
-  //     './assets/swapandplay1.jpg',
-  //     './assets/swapandplay2.jpg',
-  //     './assets/swapandplay3.jpg',
-  //     './assets/swapandplay4.jpg'
-  //   ],
-  //   description:
-  //     'A drop-in social play session for little ones and their grown-ups — come along knowing other local families will be there.',
-  //   details: [
-  //     'A relaxed, social play session',
-  //     'Meet and chat with other local families',
-  //     'Clean, shoe-free play space',
-  //     'Play and explore at your own pace',
-  //     'Tea & coffee included',
-  //     'Suitable for babies, toddlers and preschoolers'
-  //   ],
-  //   bookingUrl: '#'
-  // },
-
   {
     slug: 'wednesday-open-play-25-november',
     title: 'Wednesday Open Play 🧸',
@@ -1291,148 +877,7 @@ module.exports = [
       'Registration for Hickory House Nursery families is arranged directly with their staff',
     ],
   },
-
-
-  // {
-  //   slug: 'swap-and-play-deal-5-november',
-  //   title: 'Swap & Play Deal ☕🧁',
-  //   date: '2026-11-05',
-  //   start: '15:00',
-  //   end: '17:00',
-  //   prices: [
-  //     {
-  //       label: 'Play pass (members)',
-  //       price: 'Free',
-  //       bookingUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScK__dFJzgwvo-jfnnXnpIkEBvzXGWZzYTU_a9flEI0JlQXYA/viewform?usp=header'
-  //     },
-  //     {
-  //       label: 'Play pass (non-members)',
-  //       price: '£10',
-  //       bookingUrl: 'https://buy.stripe.com/14AfZg1RM9jj4Fz87X0Ba0C'
-  //     },
-  //   ],
-  //   images: [
-  //     './assets/social.jpg',
-  //     './assets/swapandplay1.jpg',
-  //   ],
-  //   description:
-  //     'Two hours of relaxed play with tea/coffee for grown-ups and a snack for the little ones.',
-  //   details: [
-  //     'Price includes up to 2 adults and all siblings',
-  //     'Two hours of play and exploring at your own pace',
-  //     'For families with children aged 0–5',
-  //     'Tea & coffee included',
-  //     '🧁 A snack for your little ones included',
-  //   ],
-  //   buttonLabel: 'Book',
-  //   bookingUrl: '#'
-  // },
-
-  // {
-  //   slug: 'swap-and-play-deal-12-november',
-  //   title: 'Swap & Play Deal ☕🧁',
-  //   date: '2026-11-12',
-  //   start: '15:00',
-  //   end: '17:00',
-  //   prices: [
-  //     {
-  //       label: 'Play pass (members)',
-  //       price: 'Free',
-  //       bookingUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScK__dFJzgwvo-jfnnXnpIkEBvzXGWZzYTU_a9flEI0JlQXYA/viewform?usp=header'
-  //     },
-  //     {
-  //       label: 'Play pass (non-members)',
-  //       price: '£10',
-  //       bookingUrl: 'https://buy.stripe.com/14AfZg1RM9jj4Fz87X0Ba0C'
-  //     },
-  //   ],
-  //   images: [
-  //     './assets/social.jpg',
-  //     './assets/swapandplay1.jpg',
-  //   ],
-  //   description:
-  //     'Two hours of relaxed play with tea/coffee for grown-ups and a snack for the little ones.',
-  //   details: [
-  //     'Price includes up to 2 adults and all siblings',
-  //     'Two hours of play and exploring at your own pace',
-  //     'For families with children aged 0–5',
-  //     'Tea & coffee included',
-  //     '🧁 A snack for your little ones included',
-  //   ],
-  //   buttonLabel: 'Book',
-  //   bookingUrl: '#'
-  // },
-
-  // {
-  //   slug: 'swap-and-play-deal-19-november',
-  //   title: 'Swap & Play Deal ☕🧁',
-  //   date: '2026-11-19',
-  //   start: '15:00',
-  //   end: '17:00',
-  //   prices: [
-  //     {
-  //       label: 'Play pass (members)',
-  //       price: 'Free',
-  //       bookingUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScK__dFJzgwvo-jfnnXnpIkEBvzXGWZzYTU_a9flEI0JlQXYA/viewform?usp=header'
-  //     },
-  //     {
-  //       label: 'Play pass (non-members)',
-  //       price: '£10',
-  //       bookingUrl: 'https://buy.stripe.com/14AfZg1RM9jj4Fz87X0Ba0C'
-  //     },
-  //   ],
-  //   images: [
-  //     './assets/social.jpg',
-  //     './assets/swapandplay1.jpg',
-  //   ],
-  //   description:
-  //     'Two hours of relaxed play with tea/coffee for grown-ups and a snack for the little ones.',
-  //   details: [
-  //     'Price includes up to 2 adults and all siblings',
-  //     'Two hours of play and exploring at your own pace',
-  //     'For families with children aged 0–5',
-  //     'Tea & coffee included',
-  //     '🧁 A snack for your little ones included',
-  //   ],
-  //   buttonLabel: 'Book',
-  //   bookingUrl: '#'
-  // },
-
-  // {
-  //   slug: 'swap-and-play-deal-26-november',
-  //   title: 'Swap & Play Deal ☕🧁',
-  //   date: '2026-11-26',
-  //   start: '15:00',
-  //   end: '17:00',
-  //   prices: [
-  //     {
-  //       label: 'Play pass (members)',
-  //       price: 'Free',
-  //       bookingUrl: 'https://docs.google.com/forms/d/e/1FAIpQLScK__dFJzgwvo-jfnnXnpIkEBvzXGWZzYTU_a9flEI0JlQXYA/viewform?usp=header'
-  //     },
-  //     {
-  //       label: 'Play pass (non-members)',
-  //       price: '£10',
-  //       bookingUrl: 'https://buy.stripe.com/14AfZg1RM9jj4Fz87X0Ba0C'
-  //     },
-  //   ],
-  //   images: [
-  //     './assets/social.jpg',
-  //     './assets/swapandplay1.jpg',
-  //   ],
-  //   description:
-  //     'Two hours of relaxed play with tea/coffee for grown-ups and a snack for the little ones.',
-  //   details: [
-  //     'Price includes up to 2 adults and all siblings',
-  //     'Two hours of play and exploring at your own pace',
-  //     'For families with children aged 0–5',
-  //     'Tea & coffee included',
-  //     '🧁 A snack for your little ones included',
-  //   ],
-  //   buttonLabel: 'Book',
-  //   bookingUrl: '#'
-  // }
-    {
+  {
     slug: 'baby-club-2027-01-27',
     title: 'Baby Club with Claire 👶',
     date: '2027-01-27',
@@ -1800,5 +1245,133 @@ module.exports = [
       'Tea and coffee included'
     ],
     bookingUrl: '#'
-  }
+  },
+    // Regular play sessions – December 2026 and January 2027
+  ...(() => {
+    const sessions = [];
+
+    const day = new Date(Date.UTC(2026, 11, 28));
+    const lastDay = new Date(Date.UTC(2027, 0, 31));
+
+    while (day <= lastDay) {
+      const date = day.toISOString().slice(0, 10);
+      const weekday = day.getUTCDay();
+
+      // Monday, Tuesday and Thursday
+      if ([1, 2, 4].includes(weekday) && date !== '2026-12-31') {
+        const slots = [
+          {
+            title: 'Play Session 🦄',
+            start: '8:00',
+            end: '10:00',
+            slug: 'play-session'
+          },
+          {
+            title: 'Play Session 🦄',
+            start: '10:00',
+            end: '12:00',
+            slug: 'late-morning-play'
+          },
+          {
+            title: 'Play Session 🦄',
+            start: '12:00',
+            end: '14:00',
+            slug: 'afternoon-play'
+          },
+          {
+            title: 'Play Session 🦄',
+            start: '14:00',
+            end: '16:00',
+            slug: 'late-afternoon-play'
+          },
+          {
+            title: 'Play Session 🦄',
+            start: '16:00',
+            end: '18:00',
+            slug: 'evening-play'
+          }
+        ];
+
+        slots.forEach(slot => {
+          sessions.push({
+            slug: `${slot.slug}-${date}`,
+            title: slot.title,
+            date,
+            start: slot.start,
+            end: slot.end,
+            prices: [
+              {
+                label: 'Drop-in',
+                price: '£7',
+                bookingUrl: 'https://buy.stripe.com/cNi9AS7c67bb0pj4VL0Ba0Q'
+              }
+            ],
+            images: [
+              './assets/swapandplay1.jpg',
+              './assets/swapandplay2.jpg',
+              './assets/swapandplay3.jpg',
+              './assets/swapandplay4.jpg'
+            ],
+            description:
+              'A relaxed play session at Swap & Play. Let little ones explore, play and enjoy a change of scenery while you meet other local families. Arrive at any point during your booked two-hour session.',
+            details: [
+              'A relaxed, two-hour play session',
+              'Arrive at any point during your booked session',
+              'Meet and chat with other local families',
+              'Play and explore at your own pace',
+              'Tea & coffee included',
+              'Suitable for babies, toddlers and preschoolers',
+              'Free for members',
+              'Price is per family'
+            ],
+            buttonLabel: 'Book',
+            bookingUrl: '#'
+          });
+        });
+      }
+
+      // Saturday morning, starting 2 January
+      if (weekday === 6 && date >= '2027-01-02') {
+        sessions.push({
+          slug: `saturday-play-session-${date}`,
+          title: 'Saturday Play Session 💡🦄⭐',
+          date,
+          start: '10:00',
+          end: '12:00',
+          prices: [
+            {
+              label: 'Drop-in',
+              price: '£7',
+              bookingUrl: 'https://buy.stripe.com/cNi9AS7c67bb0pj4VL0Ba0Q'
+            }
+          ],
+          images: [
+            './assets/swapandplay1.jpg',
+            './assets/swapandplay2.jpg',
+            './assets/swapandplay3.jpg',
+            './assets/swapandplay4.jpg'
+          ],
+          description:
+            'A relaxed Saturday morning of play at Swap & Play. Let little ones explore, play and enjoy a change of scenery while you meet other local families.',
+          details: [
+            'A relaxed, two-hour play session',
+            'Arrive at any point during your booked session',
+            'Meet and chat with other local families',
+            'Play and explore at your own pace',
+            'Tea & coffee included',
+            'Suitable for babies, toddlers and preschoolers',
+            'Free for members',
+            'Price is per family'
+          ],
+          buttonLabel: 'Book',
+          bookingUrl: '#'
+        });
+      }
+
+      day.setUTCDate(day.getUTCDate() + 1);
+    }
+
+    return sessions;
+  })(),
 ];
+
